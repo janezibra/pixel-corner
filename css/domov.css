@@ -1,0 +1,5 @@
+/* index.html in o-nas.html */
+.pasica { display:flex; justify-content:space-between; align-items:center; gap:2rem; padding:2.5rem; background:var(--temna); }
+.pasica div { background:#fff; padding:1.5rem; max-width:30rem; }
+.pasica > span { font-size:9rem; }
+@media (max-width:750px) { .pasica > span { display:none; } }
