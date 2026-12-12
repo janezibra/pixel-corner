@@ -1,0 +1,18 @@
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+# sistem in urejevalniki
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+# gradnja
+_site/
