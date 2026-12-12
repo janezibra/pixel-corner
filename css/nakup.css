@@ -1,0 +1,10 @@
+/* kosarica.html in kontakt.html */
+.desno { grid-template-columns:1fr 300px; }
+.skupaj { font-size:1.3rem; font-weight:700; border-top:2px solid var(--temna); padding-top:.6rem; }
+.drsi { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; border:2px solid var(--rob); }
+th, td { padding:.8rem; text-align:left; border-bottom:1px solid var(--rob); }
+thead { background:var(--svetla); }
+iframe { width:100%; height:300px; border:2px solid var(--rob); }
+#potrditev { display:none; } #potrditev:target { display:block; }
+@media (max-width:750px) { .desno { grid-template-columns:1fr; } }
