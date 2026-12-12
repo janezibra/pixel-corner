@@ -1,0 +1,68 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[slovene]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx,float,hyperref}
+\newcommand{\posnetek}[3]{\begin{figure}[H]\centering
+\IfFileExists{../slike/#1.png}{\includegraphics[width=.9\linewidth,height=.4\textheight,keepaspectratio]{../slike/#1.png}}{\fbox{Manjka slike/#1.png}}
+\caption{#2}\label{#3}\end{figure}}
+\title{Spletna stran trgovine Pixel Corner}
+\author{Anže \and Domen \and Nejc}
+\date{\today}
+\begin{document}
+\maketitle
+\tableofcontents
+
+\section{Opis spletne strani}
+Pixel Corner je predstavitvena spletna trgovina z igrami, konzolami in dodatki. Ima šest strani: stran O nas, domačo stran, trgovino, podrobnosti izdelka, košarico in kontakt. Blagajna je predvidena v naslednji fazi.
+
+\section{Tehnični del}
+\subsection{Struktura projekta}
+\begin{verbatim}
+index.html                   domaca stran
+trgovina.html                seznam izdelkov s filtri
+izdelek.html                 podrobnosti izdelka
+kosarica.html                kosarica in povzetek
+o-nas.html                   predstavitev trgovine
+kontakt.html                 obrazec, podatki, zemljevid
+css/style.css                skupno oblikovanje
+css/domov.css                domaca stran in O nas
+css/trgovina.css             trgovina in izdelek
+css/nakup.css                kosarica in kontakt
+.github/workflows/pages.yml  samodejna objava
+.gitignore                   izkljucene datoteke
+README.md                    povezava do strani
+slike/                       posnetki zaslona
+dokumentacija/               izvorna datoteka in PDF
+\end{verbatim}
+
+\subsection{Strani in povezave}
+Vse strani imajo enako glavo (logotip, meni, iskanje, košarica) in nogo. Povezava \emph{O nas} odpre \texttt{o-nas.html}. Na telefonu se meni skrije pod gumb \emph{Meni}. Z domače strani gumb \emph{Poglej ponudbo} in kategorije vodijo v trgovino. Na strani izdelka je prikazan SNES. Košarica vsebuje tri vzorčne izdelke. Stran uporablja samo HTML in CSS.
+
+\subsection{Tehnologije in orodja}
+HTML5, CSS3 (flexbox in grid), OpenStreetMap, Git (Git Bash oziroma Terminal), GitHub, GitHub Actions, GitHub Pages in \LaTeX.
+
+\subsection{Objava}
+Ob potisku sprememb HTML, CSS ali datoteke delovnega toka na vejo \texttt{main} GitHub Actions skopira strani v mapo \texttt{\_site} in jo objavi na GitHub Pages.
+
+\subsection{Prenos in zagon}
+\begin{verbatim}
+git clone https://github.com/janezibra/pixel-corner.git
+cd REPOZITORIJ
+\end{verbatim}
+Nato v brskalniku odpremo datoteko \texttt{index.html}. Strežnik ni potreben.
+
+\section{Navodila za uporabo}
+Na domači strani (slika~\ref{sl:domov}) obiskovalec izbere kategorijo ali gre v trgovino. V trgovini (slika~\ref{sl:trgovina}) filtrira po kategoriji, platformi in stanju. Stran izdelka (slika~\ref{sl:izdelek}) prikaže SNES z razširljivimi opisi. Košarica (slika~\ref{sl:kosarica}) prikaže vzorčno naročilo. Na strani Kontakt (slika~\ref{sl:kontakt}) izpolni obrazec in dobi obvestilo; sporočilo se ne pošlje.
+
+Stran O nas (slika~\ref{sl:onas}) opiše trgovino in preverjanje rabljene opreme.
+
+\posnetek{index}{Domača stran}{sl:domov}
+\posnetek{trgovina}{Trgovina}{sl:trgovina}
+\posnetek{izdelek}{Podrobnosti izdelka}{sl:izdelek}
+\posnetek{kosarica}{Košarica}{sl:kosarica}
+\posnetek{kontakt}{Kontakt}{sl:kontakt}
+\posnetek{o-nas}{O nas}{sl:onas}
+
+\end{document}
