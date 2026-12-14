@@ -1,0 +1,16 @@
+/* trgovina.html in izdelek.html */
+.velika { height:380px; font-size:9rem; }
+.male { grid-template-columns:repeat(4,1fr); margin-top:1rem; }
+.male .slika { height:80px; font-size:2rem; cursor:pointer; }
+.levo { grid-template-columns:230px 1fr; }
+.drobtine { color:#6b6880; }
+.stolpca:has([name=kat]:checked):not(:has([value=Konzole]:checked)) .kartica[data-kat=Konzole] { display:none; }
+.stolpca:has([name=kat]:checked):not(:has([value=Igre]:checked)) .kartica[data-kat=Igre] { display:none; }
+.stolpca:has([name=kat]:checked):not(:has([value=Dodatki]:checked)) .kartica[data-kat=Dodatki] { display:none; }
+.stolpca:has([name=plat]:checked):not(:has([value=PlayStation]:checked)) .kartica[data-plat=PlayStation] { display:none; }
+.stolpca:has([name=plat]:checked):not(:has([value=Nintendo]:checked)) .kartica[data-plat=Nintendo] { display:none; }
+.stolpca:has([name=plat]:checked):not(:has([value=Xbox]:checked)) .kartica[data-plat=Xbox] { display:none; }
+.stolpca:has([name=plat]:checked):not(:has([value=Sega]:checked)) .kartica[data-plat=Sega] { display:none; }
+.stolpca:has([name=stanje]:checked):not(:has([value=Novo]:checked)) .kartica[data-stanje=Novo] { display:none; }
+.stolpca:has([name=stanje]:checked):not(:has([value=Rabljeno]:checked)) .kartica[data-stanje=Rabljeno] { display:none; }
+@media (max-width:750px) { .levo { grid-template-columns:1fr; } }
